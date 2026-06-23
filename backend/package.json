@@ -1,0 +1,24 @@
+{
+  "name": "estoque-backend",
+  "version": "1.0.0",
+  "description": "API REST para Sistema de Controle de Estoque - SENAI",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "nodemon src/server.js",
+    "db:generate": "prisma generate",
+    "db:push": "prisma db push",
+    "db:seed": "node src/prisma/seed.js"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.14.0",
+    "bcryptjs": "^2.4.3",
+    "cors": "^2.8.5",
+    "express": "^4.19.2",
+    "jsonwebtoken": "^9.0.2",
+    "lowdb": "^1.0.0",
+    "prisma": "^5.14.0",
+    "sql.js": "^1.14.1",
+    "uuid": "^10.0.0"
+  }
+}

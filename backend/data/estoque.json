@@ -1,0 +1,48 @@
+{
+  "usuarios": [
+    {
+      "id": "28c8f9ce-8b58-44ff-86a5-4865709f8e01",
+      "nome": "Administrador",
+      "email": "admin@senai.com",
+      "senha": "$2a$10$Ev2x7p3diyhTeWCCbS27Few1Mk.YVqGGjGYZPndp4LZy68daiJx6m",
+      "perfil": "ADMIN"
+    },
+    {
+      "id": "e4144193-108f-49b7-9d23-1c11df87fb75",
+      "nome": "João Funcionário",
+      "email": "joao@senai.com",
+      "senha": "$2a$10$6rvjvAvktvpXv8nnvzjIjuWaUzw6XrG09TbLcjOnjl4.WKYmglxLm",
+      "perfil": "FUNCIONARIO"
+    }
+  ],
+  "produtos": [
+    {
+      "id": "45e0a331-b476-4dff-99e2-7c1c5ff34f05",
+      "codigo": "PRD-001",
+      "nome": "Parafuso M8 Aço Inox",
+      "quantidade": 500,
+      "preco": 0.75
+    },
+    {
+      "id": "b174a9b6-789a-4a87-ad4b-9e0e61dfcd1b",
+      "codigo": "PRD-002",
+      "nome": "Porca M8",
+      "quantidade": 300,
+      "preco": 0.5
+    },
+    {
+      "id": "61afb8d2-99ba-48b0-9b97-86b5f4c6f263",
+      "codigo": "PRD-003",
+      "nome": "Cabo USB-C 1m",
+      "quantidade": 75,
+      "preco": 29.9
+    },
+    {
+      "id": "6f146837-7cbd-4a4b-aa92-30b0bc435795",
+      "codigo": "PRD-004",
+      "nome": "Placa Arduino Uno R3",
+      "quantidade": 12,
+      "preco": 89.9
+    }
+  ]
+}

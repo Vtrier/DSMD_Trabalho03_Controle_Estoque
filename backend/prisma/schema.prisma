@@ -1,0 +1,24 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "sqlite"
+  url      = "file:./estoque.db"
+}
+
+model Usuario {
+  id     String @id @default(uuid())
+  nome   String
+  email  String @unique
+  senha  String
+  perfil String // "ADMIN" ou "FUNCIONARIO"
+}
+
+model Produto {
+  id         String @id @default(uuid())
+  codigo     String @unique
+  nome       String
+  quantidade Int
+  preco      Float
+}
